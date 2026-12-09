@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+dist/
+*.log
+.DS_Store
+.env*
+playwright-report/
+test-results/
+/tmp/
+assets/blender/renders/*.png
+assets/blender/renders/*.exr
+!public/cinema/**
+
+tsconfig.tsbuildinfo
+__pycache__/
+*.pyc

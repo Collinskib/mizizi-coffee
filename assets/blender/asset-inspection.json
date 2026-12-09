@@ -1,0 +1,130 @@
+[
+  {
+    "file": "assets/downloads/roasting/drum-coffee-roaster.glb",
+    "meshes": 4,
+    "dims_xyz": [
+      1.763,
+      1.58,
+      1.9
+    ],
+    "min": [
+      -0.99,
+      -0.83,
+      0.0
+    ],
+    "max": [
+      0.773,
+      0.75,
+      1.9
+    ],
+    "objects": 5
+  },
+  {
+    "file": "assets/downloads/grinder/coffee-grinder.glb",
+    "meshes": 4,
+    "dims_xyz": [
+      0.32,
+      0.43,
+      0.675
+    ],
+    "min": [
+      -0.16,
+      -0.245,
+      0.0
+    ],
+    "max": [
+      0.16,
+      0.185,
+      0.675
+    ],
+    "objects": 5
+  },
+  {
+    "file": "assets/downloads/plant/coffee-harvest.glb",
+    "meshes": 12,
+    "dims_xyz": [
+      1.8121,
+      1.665,
+      2.3853
+    ],
+    "min": [
+      -0.905,
+      -0.843,
+      -0.547
+    ],
+    "max": [
+      0.907,
+      0.822,
+      1.839
+    ],
+    "objects": 12
+  },
+  {
+    "file": "assets/downloads/plant/potted-coffee-plant.glb",
+    "meshes": 1,
+    "dims_xyz": [
+      1.2361,
+      1.2498,
+      1.9008
+    ],
+    "min": [
+      -0.616,
+      -0.625,
+      -0.954
+    ],
+    "max": [
+      0.62,
+      0.624,
+      0.947
+    ],
+    "objects": 1
+  },
+  {
+    "file": "assets/downloads/espresso/espresso-machine.glb",
+    "error": "Error: Extension EXT_meshopt_compression is not available on this addon version\n"
+  },
+  {
+    "file": "assets/downloads/packaging/blank-coffee-bag.glb",
+    "meshes": 1,
+    "dims_xyz": [
+      0.9149,
+      0.6563,
+      1.8813
+    ],
+    "min": [
+      -0.457,
+      -0.328,
+      -0.944
+    ],
+    "max": [
+      0.458,
+      0.328,
+      0.938
+    ],
+    "objects": 1
+  },
+  {
+    "file": "assets/downloads/cup/espresso-cup.glb",
+    "error": "Error: Extension EXT_meshopt_compression is not available on this addon version\n"
+  },
+  {
+    "file": "assets/downloads/sack/green-coffee-sack.glb",
+    "meshes": 4,
+    "dims_xyz": [
+      0.5201,
+      0.524,
+      0.66
+    ],
+    "min": [
+      -0.26,
+      -0.264,
+      0.0
+    ],
+    "max": [
+      0.26,
+      0.26,
+      0.66
+    ],
+    "objects": 5
+  }
+]
